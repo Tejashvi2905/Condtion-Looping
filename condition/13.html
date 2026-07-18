@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let amount = 2890;
+        let notes = [2000, 500, 200, 100, 50, 20, 10];
+
+        for (let note of notes) {
+        let count = Math.floor(amount / note);
+        if (count > 0) {
+            console.log(note + " = " + count);
+            amount %= note;
+        }
+        }
+    </script>
+</body>
+</html>

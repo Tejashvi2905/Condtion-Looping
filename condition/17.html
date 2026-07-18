@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let a = 1, b = -5, c = 6;
+        let d = b*b - 4*a*c;
+
+        if (d >= 0) {
+        let r1 = (-b + Math.sqrt(d)) / (2*a);
+        let r2 = (-b - Math.sqrt(d)) / (2*a);
+        console.log("Roots:", r1, r2);
+        } else {
+        console.log("No real roots");
+        }
+    </script>
+</body>
+</html>
